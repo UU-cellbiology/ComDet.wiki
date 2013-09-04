@@ -1,6 +1,6 @@
 Welcome to the ComDet wiki!
 
-This is an [open-source software](http://www.gnu.org/licenses/gpl.html) for finding and analyzing colocalization of intensity spots (particles, vesicles, dots, etc in microscopy images). 
+This is an [open-source software](http://www.gnu.org/licenses/gpl.html) for finding and analyzing colocalization of intensity spots (particles, vesicles, dots, etc) in microscopy images with heterogeneous background. 
 It is developed as a plugin for [ImageJ](http://rsbweb.nih.gov/ij/).
 
 
