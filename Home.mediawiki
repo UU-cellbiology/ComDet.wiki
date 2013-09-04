@@ -1,6 +1,6 @@
 Welcome to the '''ComDet''' wiki!
 
-<img src="http://katpyxa.info/software/ComDet/comdet_emblem.png" align="right" style="padding:100px"/> This is an [http://www.gnu.org/licenses/gpl.html open-source software] for finding and analyzing colocalization of intensity spots (particles, vesicles, dots, etc) in microscopy images with heterogeneous background. It is developed as a plugin for [http://rsbweb.nih.gov/ij/ ImageJ].
+<img src="http://katpyxa.info/software/ComDet/comdet_emblem.png" align="right" style="padding:100px"/> This is an [http://www.gnu.org/licenses/gpl.html open-source] [http://rsbweb.nih.gov/ij/ ImageJ] plugin for finding and analyzing colocalization of intensity spots (particles, vesicles, dots, etc) in microscopy images with heterogeneous background.
 
 * '''[[How to install plugin]]'''
 * '''How to use plugin (Text Tutorial)''' (coming soon)
