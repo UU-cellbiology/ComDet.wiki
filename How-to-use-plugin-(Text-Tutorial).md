@@ -1,6 +1,6 @@
 Open the image to be analyzed in ImageJ. In general plugin works in two modes: 
-* particles detection
-* particles detection and colocalization analysis.
+* particles detection (whole image or ROI)
+* particles detection and colocalization analysis (whole image or ROI).
 
 For colocalization you need an image containing two color channels. Plugin auto-detects the number of channels and if it is equal to two then the plugin will automatically switch to second mode.
 
