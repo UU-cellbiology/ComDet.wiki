@@ -44,3 +44,5 @@ To get colocalization analysis you need to check "Calculate colocalization?" box
 
 And again, it will give 'Results' and 'Summary' tables. Now the last one contains colocalization information (percentage, etc).
 Also 'only ROI detection' mode (as described above) works in this case.
+
+Questions? E-mail: katpyxa gmail com
