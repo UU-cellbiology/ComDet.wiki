@@ -2,6 +2,6 @@ To use this plugin you will need to have an [ImageJ](http://rsbweb.nih.gov/ij/do
 
 To install plugin:
 
-* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/ComDet_.jar?raw=true) into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for C:\Program Files\ImageJ\plugins)
+* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/ComDet_.jar?raw=true) **and** [Jama library](https://github.com/ekatrukha/ComDet/blob/master/Jama-1.0.2.jar?raw=true) file into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for C:\Program Files\ImageJ\plugins)
 * restart ImageJ/Fiji
 * plugin will appear in Plugins menu
