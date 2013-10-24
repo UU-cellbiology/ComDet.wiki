@@ -3,7 +3,7 @@ Welcome to the '''ComDet''' plugin wiki!
 <img src="http://katpyxa.info/software/ComDet/comdet_emblem.png" align="right" style="padding:100px"/> This is [http://www.gnu.org/licenses/gpl.html open-source] [http://rsbweb.nih.gov/ij/ ImageJ] plugin for finding and/or analyzing colocalization of bright intensity spots (particles, vesicles, comets, dots, etc) in images with heterogeneous background (microscopy, astronomy, engineering, etc).
 <br />
 * '''[[How to install plugin]]'''
-* '''How to use plugin (Text Tutorial)''' (coming soon)
+* '''[[How to use plugin (Text Tutorial)]]'''
 * '''How to use plugin (Video Tutorial)''' (coming soon)
 * '''Possible problems and solutions''' (coming soon)
 * '''How it works''' (coming soon)
