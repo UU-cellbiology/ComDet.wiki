@@ -4,8 +4,7 @@ Welcome to the '''ComDet''' plugin wiki!
 <br />
 * '''[[How to install plugin]]'''
 * '''[[How to use plugin (Text Tutorial)]]'''
-* '''How to use plugin (Video Tutorial)''' (coming soon)
-* '''Possible problems and solutions''' (coming soon)
+* '''FAQ and troubleshooting''' (coming soon)
 * '''How it works''' (coming soon)
 
 
