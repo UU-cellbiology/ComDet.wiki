@@ -1,6 +1,6 @@
 ## 0.3.4
 - image thresholding/particle detection improved;
-- now gives error using "Sort Results" with empty Results table;
+- now gives error message if using "Sort Results" with empty Results table;
 
 ## 0.3.3
 - first public release;
