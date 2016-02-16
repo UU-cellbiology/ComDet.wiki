@@ -1,3 +1,7 @@
+## 0.3.5
+- image thresholding improved for non-gaussian noise (confocal-like); if histogram is "peaked", the peak is removed;
+- particle area threshold is increased giving more particles;
+
 ## 0.3.4
 - image thresholding/particle detection improved;
 - now gives error message if using "Sort Results" with empty Results table;
