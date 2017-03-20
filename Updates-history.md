@@ -1,8 +1,9 @@
 ## 0.3.6
-- shapes of ROI changed to rectangular;
+- shapes of ROIs changed from circular to rectangular;
 - added possibility to include spots that are larger than specified size;
 - added integrated intensity quantification (minus BG) and ratio for 2-channel image;
 - for 2-channel image added 2 extra modes, when detection happens in only one channel and then another channel is quantified;
+- fixed field names to allow scripting;
 
 ## 0.3.5
 - image thresholding improved for non-gaussian noise (confocal-like); if histogram is "peaked", the peak is removed;
