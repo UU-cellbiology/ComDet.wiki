@@ -4,6 +4,7 @@ Welcome to the '''ComDet''' plugin wiki!
 <br />
 * '''[[How to install plugin]]'''
 * '''[[How to use plugin (Text Tutorial)]]'''
+* '''[[How does detection work?]]'''
 
 
 
