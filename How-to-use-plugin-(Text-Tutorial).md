@@ -71,7 +71,7 @@ Columns are:
 5. _Slice_ = corresponding slice number (if z-stack)
 6. _Frame_ = corresponding frame number (if timelapse)
 7. _xMin_, _yMin_, _xMax_, _yMax_ = coordinate of rectangle around spot (in pixels)
-8. _NArea_ = [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F)of the spot in pixels
+8. _NArea_ = [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) of the spot in pixels
 9. _IntegratedInt_ = sum of all pixels intensity inside [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) minus average spot-specific backgrounds. Background value is calculates as average intensity of pixels on perimeter of the rectangle.
 10. _Colocalized_ = 0 if spot does not colocalize with another and 1 if it does.
 11. _IntensityRatio_ = Ratio of spot's _IntegratedInt_ to _IntegratedInt_ of corresponding colocalized spot.
