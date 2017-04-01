@@ -45,7 +45,10 @@ If your image contains two channels then after pressing 'Detect Particles' the d
 In this case you can specify the same parameters of detection for each channel separately.
 To get colocalization analysis you need to choose "_Two channels detection: Detect in both channels independently_" option and check "_Calculate colocalization?_" box. If you uncheck it, then only detection will be performed. 
 
-There is an additional parameter in case of colocalization: maximum distance between spots' centers. It defines at what distance (in pixels) two spots in different channels are considered to be localized. 
+There is an additional parameter in case of colocalization: maximum distance between spots' centers. It defines at what maximum distance (in pixels) two spots in different channels are considered to be localized.  
+
+**So colocalization is based on the distance between spots' centers!**
+
 After detection is finished ComDet marks detected particles with rectangles of their own channel colour and colocalized particles in yellow:
 
 ![colocalization mark](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_mark_v2.png)
