@@ -1,5 +1,5 @@
 ## 0.3.6.1
--added integrated intensity for the case of detection in one channel and quantification in another.
+- added integrated intensity for the case of detection in one channel and quantification in another.
 
 ## 0.3.6
 - shapes of ROIs changed from circular to rectangular;
