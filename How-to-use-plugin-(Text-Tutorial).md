@@ -55,9 +55,9 @@ After detection is finished ComDet marks detected particles with rectangles of t
 
 ![colocalization mark](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_mark_v2.png)
 
-Also "_Add to ROI Manager_" option is available. ROIs will have names in the format of d(detection# in Results table)_ch(#channel)_sl(#slice)_fr(#frame)_c(0 if particle is not colocalized and 1 if it is, see below). You can add all detected particles or only those that colocalize.
+Also "_Add to ROI Manager_" option is available. ROIs will have names in the format of d(detection# in Results table)_ch(#channel)_sl(#slice)_fr(#frame)_c(0 if particle is not colocalized and 1 if it is). You can add all detected particles or only those that colocalize.
 
-For two channels detection, there are two options: "_Detect in channel 1(2), quantify in channel 2(1)_". In this case detection of spots will be done only in specified channel. For the other channel, same spots intensities would be quantified over the same area as in the "detection" channel (whether there is spot there or not). 
+For two channels detection, there are three options: "_Detect in both channels independently_" or "_Detect in channel 1(2), quantify in channel 2(1)_". In this case detection of spots will be done only in specified channel. For the other channel, same spots intensities would be quantified over the same area as in the "detection" channel (whether there is spot there or not). 
 
 ## Results table
 Here is example of '_Results_' table ('_Summary_' table is kind of self-explanatory). 
