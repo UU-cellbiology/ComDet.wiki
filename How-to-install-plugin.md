@@ -6,9 +6,9 @@ To install plugin in FIJI:
 * go to Help -> Update and press "Manage update sites" button
 * press "Add update site" button and put the following link there http://sites.imagej.net/Ekatrukha/
 
-To install plugin manually:
+To install plugin manually in ImageJ:
 
-* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/target/ComDet_-0.3.7.jar?raw=true) file into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for _C:\Program Files\ImageJ\plugins_)
+* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/target/ComDet_-0.3.7.jar?raw=true) **and** [JAMA library](https://math.nist.gov/javanumerics/jama/Jama-1.0.3.jar) files into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for _C:\Program Files\ImageJ\plugins_)
 * restart ImageJ/Fiji
 * plugin will appear in _Plugins_ menu
 
