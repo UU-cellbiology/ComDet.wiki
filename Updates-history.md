@@ -4,6 +4,7 @@ Major update. Detection is more sensitive comparing to previous versions, so res
 - Mavenization finally happened;
 - changed the way of histogram calculation for detection of image background and noise (on a convoluted). Instead of 256 bins by default, it used [Freedman-Diaconis rule](https://en.wikipedia.org/wiki/Freedman%E2%80%93Diaconis_rule) to calculate optimal bin number. It should help with detection on images that contain some large bright spot (nucleus);
 - threshold in binary images is lowered, increasing overall sensitivity and making detection more robust; 
+- Detection's intensity threshold (sensitivity) is now a number, rather selection box;
 
 ## 0.3.6.1
 - added integrated intensity for the case of detection in one channel and quantification in another.
