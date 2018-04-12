@@ -12,12 +12,14 @@ Launch the detection by choosing _Plugins->ComDet->Detect Particles_.
 ## Simple detection
 
 If the image is not two channels image, the following dialog window will appear:
-![detection only](http://katpyxa.info/software/ComDet/ComDet_detection_only_v2.png)
+![detection only](http://katpyxa.info/software/ComDet/ComDet_detection_only_v3.png)
 
-Specify estimated particles size and sensitivity (intensity) and press OK.
+Specify estimated particles size and intensity threshold (particle brightness) and press OK.
 To have good detection usually you need to play with parameters and see how it goes.  
 
 By default plugin looks only for particles of specified size. If you check "_Include larger particles?_" box, it will also try to quantify bigger spots.  
+
+If you choose "_Add to ROI Manager_" option ("All particles"), plugin will add detected rectangular ROIs around particles to [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...). ROIs will have names in the format of d(detection# in Results table)_ch(#channel)_sl(#slice)_fr(#frame)_c(0 if particle is not colocalized and 1 if it is, see below).
 
 After pressing OK plugin runs and add rectangles in overlay on top of detected particles.
 
@@ -40,7 +42,7 @@ In this case only particles in that ROI will be detected:
 
 If your image contains two channels then after pressing 'Detect Particles' the dialog will look a bit more complex:
 
-![detect and colocalize](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_v2.png)
+![detect and colocalize](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_v3.png)
 
 In this case you can specify the same parameters of detection for each channel separately.
 To get colocalization analysis you need to choose "_Two channels detection: Detect in both channels independently_" option and check "_Calculate colocalization?_" box. If you uncheck it, then only detection will be performed. 
@@ -53,9 +55,9 @@ After detection is finished ComDet marks detected particles with rectangles of t
 
 ![colocalization mark](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_mark_v2.png)
 
-**New in 0.3.6**: For two channels detection, there are two new options: "_Detect in channel 1(2), quantify in channel 2(1)_". In this case detection of spots will be done only in specified channel. For the other channel, same spots intensities would be quantified over the same area as in the "detection" channel (whether there is spot there or not). 
+Also "_Add to ROI Manager_" option is available. ROIs will have names in the format of d(detection# in Results table)_ch(#channel)_sl(#slice)_fr(#frame)_c(0 if particle is not colocalized and 1 if it is, see below). You can add all detected particles or only those that colocalize.
 
-Also '_only ROI detection_' mode (as described above) works in this case. 
+For two channels detection, there are two options: "_Detect in channel 1(2), quantify in channel 2(1)_". In this case detection of spots will be done only in specified channel. For the other channel, same spots intensities would be quantified over the same area as in the "detection" channel (whether there is spot there or not). 
 
 ## Results table
 Here is example of '_Results_' table ('_Summary_' table is kind of self-explanatory). 
@@ -75,8 +77,4 @@ Columns are:
 9. _IntegratedInt_ = sum of all pixels intensity inside [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) minus average spot-specific backgrounds. Background value is calculates as average intensity of pixels on perimeter of the rectangle.
 10. _Colocalized_ = 0 if spot does not colocalize with another and 1 if it does.
 11. _IntensityRatio_ = Ratio of spot's _IntegratedInt_ to _IntegratedInt_ of corresponding colocalized spot.
-
-
-Questions? 
-
-E-mail: katpyxa gmail com
+12. _ColocIndex_ = corresponds to the detection index in Results table, corresponding to the particle in anothe channels (works only for two channel independent detection).
