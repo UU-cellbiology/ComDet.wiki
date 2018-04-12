@@ -8,7 +8,7 @@ To install plugin in FIJI:
 
 To install plugin manually:
 
-* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/target/ComDet_-0.3.7.jar) file into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for _C:\Program Files\ImageJ\plugins_)
+* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/target/ComDet_-0.3.7.jar?raw=true) file into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for _C:\Program Files\ImageJ\plugins_)
 * restart ImageJ/Fiji
 * plugin will appear in _Plugins_ menu
 
