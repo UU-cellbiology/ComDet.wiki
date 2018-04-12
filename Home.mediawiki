@@ -7,8 +7,3 @@ Welcome to the '''ComDet''' plugin wiki!
 * '''[[How does detection work?]]'''
 
 
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~<br />
-Developed in [http://cellbiology.science.uu.nl/ Cell Biology group] of Utrecht University.<br />  
-Check out [[Updates history]]. Full description and User Manual are under development.<br />   
-<a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
