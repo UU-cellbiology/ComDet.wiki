@@ -12,7 +12,7 @@ Launch the detection by choosing _Plugins->ComDet->Detect Particles_.
 ## Simple detection
 
 If the image is not two channels image, the following dialog window will appear:
-![detection only](http://katpyxa.info/software/ComDet/ComDet_detection_only_v3.png)
+![detection only](http://katpyxa.info/software/ComDet/ComDet_detection_only_v0.4.0.png)
 
 Specify estimated particles size and intensity threshold (particle brightness) and press OK.
 To have good detection usually you need to play with parameters and see how it goes.  
