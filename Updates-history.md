@@ -4,6 +4,7 @@ Major update.
 - the sensitivity of detection is now recalculated (i.e. calculated properly). So there could be detection differences in comparison with previous versions. The bug was caused by 0.3.7 update (so sensitivity from fixed values became a number, but was calculated as from a fixed range);
 - changed the way intensity results of colocalizations are reported. Now for every particle the integrated intensity is reported in both channels. Therefore there is no need for "Detect in Ch1, quantify in Ch2".. etc option anymore, it was removed. One must notice, that detection ROIs for Ch1 are different than in Ch2 for colocalized particles. Meaning, the intensity of colocalized particle 1 from channel 1 in channel 1 could differ from intensity of colocalized particle 2 from channel 2 in channel 1. Quick estimate shows that the difference is not so big and usually one channel can be chosen as a reference channel. 
 - added "Preview" buttons to dialogs. In case of two channels it shows only detection, not colocalization.
+- added log of plugin's parameters to the Log window.
 
 ## 0.3.8
 - added "Segment larger particles? (slow)" option. For large particles plugin tries to split them to a subset of smaller ones based on [Find maxima...](https://imagej.nih.gov/ij/docs/menus/process.html#find-maxima) function of ImageJ. It is quite costly computational procedure, so it is slow.
