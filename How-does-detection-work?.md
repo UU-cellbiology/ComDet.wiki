@@ -16,4 +16,6 @@ _IntegratedInt_ = _S<sub>in</sub>_ − _I<sub>bg</sub>_ ∗ _N_
 
 So from each pixel intensity I subtract average background value.
 
+Make a notice that in case of colocalization of particle 1 from channel 1 and particle 2 from channel two, their integrated intensities in the same channel can be different because of different particle sizes.
+
 
