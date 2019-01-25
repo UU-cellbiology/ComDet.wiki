@@ -1,3 +1,7 @@
+## 0.4.1
+
+- fixed the issue with intensity estimationfor colocalized particles (see previous update). Now if particle 1 from channel 1 is colocalized with particle 2 from channel 2, plugin makes a rectangular ROI that includes both corresponding particle ROIs and recalculates intensities for both particles in both channels. Now it does not matter, intensity data from which channel was taked for colocalization intensity analysis.
+
 ## 0.4.0
 Major update.
 
