@@ -2,11 +2,17 @@ In short, detection scheme is presented on this picture:
 
 ![detechtion scheme](http://katpyxa.info/software/ComDet/Detection.png)  
 
-First, the image is convoluted with Gaussian mexican hat filter with the size provided by user. Gaussian enhances spots of specified size, while "mexican hat" lobes remove inhomogeneous background.
+First, the image is convoluted with Gaussian mexican hat filter with the size provided by a user. Gaussian enhances spots of specified size, while "mexican hat" lobes remove the inhomogeneous background.
 
-On the second stage we build histogram of convoluted image and fit it with Gaussian to find a threshold. Gaussian fit represents noise background, i.e. majority of pixels at the image. Regular cut-out is 3*SD, but in the plugin detection parameters it can be increased (SNR=3,SNR=4,SNR=5, etc). So the _Intensity threshold_ number is exactly the coefficient before SD.
+On the second stage, we build a histogram of the convoluted image and fit it with Gaussian to find a threshold. Gaussian fit represents noise background, i.e. the majority of pixels at the image. The regular cut-out is about 3*SD (i.e. particles with SNR>3), but in the plugin detection parameters, it can be increased (making it SNR=4,SNR=5,SNR=10, etc). So the _Intensity threshold_ number is exactly the coefficient before SD.
 
-Convoluted image is thresholded, some speckles are removed with dilution/erosion operations and so leftover spots are used to calculate centroid _x_,_y_ on original image. Also pixels within these spots are used for Integrated Intensity (IntegratedInt) and NArea values calculation.
+The convoluted image is thresholded, some speckles are removed with dilution/erosion operations and leftover spots are used to calculate centroid _x_,_y_ on the original image. Also pixels within these spots are used for Integrated Intensity (IntegratedInt) and **NArea** values calculation.
+
+### Using ROI/cropping images/importance of background
+
+If you selected an ROI before detection, the plugin just discards all detected spots outside of this ROI. But it still uses the _whole_ image to estimate background intensity/SD. If you crop the image with this ROI and then run ComDet on it, results will be different, since a smaller area is now used to find background characteristics.
+
+In general, the plugin 'likes' to have some backgound pixels around spots, since in this case its parameters can be estimated more precisely. 
 
 ### How is Integrated Intensity (IntegratedInt) calculated?
 
