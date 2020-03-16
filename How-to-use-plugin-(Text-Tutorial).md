@@ -1,8 +1,8 @@
-Open the image to be analyzed in ImageJ. In general plugin works in two modes: 
+Open the image to be analyzed in ImageJ. In general, the plugin works in two modes: 
 * particles detection (whole image or ROI)
 * particles detection and colocalization analysis (whole image or ROI).
 
-For **colocalization** you need an image containing **two color channels**. Plugin auto-detects the number of channels and if it is equal to two then the plugin will automatically switch to second mode (see below).
+For **colocalization** you need a [color composite image](https://imagej.net/Color_Image_Processing#Color_Composite_Images) containing **multiple color channels (two or more)**. Plugin auto-detects the number of channels and if it is more than one then the plugin will automatically switch to second mode (see below).
 
 Plugin works with time/z-stacks.  
 
@@ -11,11 +11,12 @@ Launch the detection by choosing _Plugins->ComDet->Detect Particles_.
 
 ## Simple detection
 
-If the image is not two channels image, the following dialog window will appear:
-![detection only](http://katpyxa.info/software/ComDet/ComDet_detection_only_v0.4.0.png)
+If the image is not multi-channel image, the following dialog window will appear:
+![detection only](http://katpyxa.info/software/ComDet/ComDet_detection_only_v0.5.0.png)
 
 Specify estimated particles size and intensity threshold (particle brightness) and press OK.
 To have good detection usually you need to play with parameters and see how it goes. Checkbox "_Preview..._" allows to see detection on the current picture and simplifies this task.
+The "ROI shape" option allows you to choose, if you want your detection to be displayed as "Ovals" or "Rectangles". 
 
 ![gif to show preview interface](http://katpyxa.info/software/ComDet/ComDet_preview_button.gif)
  
@@ -24,18 +25,18 @@ By default plugin looks only for particles of specified size. If you check "_Inc
 
 If "_Segment larger particles (slow)?_" box is checked, plugin will try to further split large particles into a smaller dots, if it is possible. As its name suggests, this procedure requires computational power and can be slow, especially on big images.
 
-If you choose "_Add to ROI Manager_" option ("All particles"), plugin will add detected rectangular ROIs around particles to [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...). ROIs will have names in the format of d(detection# in Results table)_ch(#channel)_sl(#slice)_fr(#frame)_c(0 if particle is not colocalized and 1 if it is, see below).
+If you choose "_Add to ROI Manager_" option ("All particles"), plugin will add detected ROIs around particles to [ROI Manager](https://imagej.nih.gov/ij/docs/guide/146-30.html#sub:ROI-Manager...). ROIs will have names in the format of ind(detection# index in Results table)_ch(#channel)_sl(#slice)_fr(#frame)).
 
-After pressing OK plugin runs and add rectangles in overlay on top of detected particles.
+After pressing OK plugin runs and add ovals/rectangles in overlay on top of detected particles.
 
 ![before and after detection](http://katpyxa.info/software/ComDet/ComDet_detection_before_after_v2.png)
 
-Also it will provide you 'Results' table containing particles' coordinates (see below) and 'Summary' table.
-I recommend to play with parameters to get a nice detection result.
+Also, it will provide you 'Results' table containing particles' coordinates (see below) and 'Summary' table.
+I recommend playing with parameters to get a nice detection result.
 
 ## Detection in ROI
 
-If you want detection to be performed in some specific region instead of whole image, select some ROI using any ImageJ ROI selection tools before launching plugin:
+If you want detection to be performed in some specific region instead of whole image, select some ROI using any ImageJ ROI selection tools **before** launching plugin:
 
 ![ROI before](http://katpyxa.info/software/ComDet/ComDet_ROI_before_v2.png)
 
@@ -43,26 +44,30 @@ In this case only particles in that ROI will be detected (also supported in "_Pr
 
 ![ROI after](http://katpyxa.info/software/ComDet/ComDet_ROI_after_v2.png)
 
-## Detection and colocalization in 2 channels
+## Detection and colocalization in multi-channel image (two or more channels)
 
-If your image contains two channels then after pressing 'Detect Particles' the dialog will look a bit more complex:
+If your image contains multiple channels then after pressing 'Detect Particles' the dialog will look differently:
 
-![detect and colocalize](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_v0.4.0.png)
+![detect and colocalize](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_v0.5.0.png)
 
-In this case you can specify the same parameters of detection for each channel separately.
+First the plugin will show the window above with general setup and later it will proceed with a series of parameter windows, specifying detection parameters for each channel. 
 To get colocalization analysis you need to check "_Calculate colocalization?_" box. If you uncheck it, then only detection will be performed. 
 
 There is an additional parameter in case of colocalization: maximum distance between spots' centers. It defines at what maximum distance (in pixels) two spots in different channels are considered to be localized.  
 
 **So colocalization is based on the distance between spots' centers!**
 
+After you press "OK", a series of windows for detection parameters for each channel will pop-up:
+
+![detect during colocalize](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_v0.5.0_multich.png)
+
 Take a notice that "_Preview_..." button in this case will only show detection, it will not mark/analyze colocalization.
 
-After detection is finished ComDet marks detected particles with rectangles of their own channel colour and colocalized particles in yellow:
+After detection is finished ComDet marks detected particles with ovals/rectangles of their own channel colour and colocalized particles in overlapping color:
 
 ![colocalization mark](http://katpyxa.info/software/ComDet/ComDet_detection_and_coloc_mark_v2.png)
 
-Also "_Add to ROI Manager_" option is available. ROIs will have names in the format of d(detection# in Results table)_ch(#channel)_sl(#slice)_fr(#frame)_c(0 if particle is not colocalized and 1 if it is). You can add all detected particles or only those that colocalize.
+Also "_Add to ROI Manager_" option is available. ROIs will have names in the format of ind(detection# index in Results table)_ch(#channel)_sl(#slice)_fr(#frame). You can add all detected particles or only those that colocalize.
 
 ## Results table
 Here is example of '_Results_' table ('_Summary_' table is kind of self-explanatory). 
