@@ -2,7 +2,8 @@
 Major update.
 
 - plugin now works with more than 2 color channels;
-- added option to choose between "Ovals" and "Rectangles" ROI shapes. 
+- added option to choose between "Ovals" and "Rectangles" ROI shapes;
+- Results table format changed.
 
 ## 0.4.2
 - changed "Summary" table to ResultsTable class, to be accessible from jython ([from this thread](https://forum.image.sc/t/saving-summary-table-using-jython-script/28057));
