@@ -72,18 +72,19 @@ Also "_Add to ROI Manager_" option is available. ROIs will have names in the for
 ## Results table
 Here is example of '_Results_' table ('_Summary_' table is kind of self-explanatory). 
 
-![Results table](http://katpyxa.info/software/ComDet/Results_v.0.4.0.png)  
+![Results table](http://katpyxa.info/software/ComDet/Results_v.0.5.0.png)  
 
 
 Columns are: 
-1. _Abs_frame_ = absolute frame number in stack (unique frame number)
-2. _X_(px)_ = _x_ coordinate of spot (centroid fitting)
-3. _Y_(px)_ = _y_ coordinate of spot (centroid fitting)
-4. _Channel_ = corresponding channel number
+1. _Abs_frame_ = absolute frame number in stack/hyperstack (unique frame number)
+2. _X__(px) = _x_ coordinate of spot (centroid fitting)
+3. _Y__(px) = _y_ coordinate of spot (centroid fitting)
+4. _Channel_ = corresponding channel number, where the particle was detected
 5. _Slice_ = corresponding slice number (if z-stack)
 6. _Frame_ = corresponding frame number (if timelapse)
 7. _xMin_, _yMin_, _xMax_, _yMax_ = coordinate of rectangle around spot (in pixels)
 8. _NArea_ = [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) of the spot in pixels
-9. _Colocalized_ = 0 if spot does not colocalize with another and 1 if it does.
-10. _ColocIndex_ = corresponds to the detection index in Results table, corresponding to the particle in another channel (if colocalized).
-11. _IntegrIntChX_ = for each channel (marked by X number) shows spot's integrated intensity: the sum of all pixels intensity inside [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) minus average spot-specific backgrounds. Background value is calculates as average intensity of pixels on perimeter of the rectangle.
+9. _IntegrIntChX_ = for each channel (marked by X number) shows the spot's integrated intensity: the sum of all pixels intensity inside [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) minus average spot-specific backgrounds. Background value is calculated as the average intensity of pixels on the perimeter of the rectangle.
+10. _ColocChX_ = equals to 1, if the spot is colocalized in this channel (marked by X number) and 0 otherwise. Notice, that it is always 1 in the channel, where the particle itself is detected (so it kind of colocalizes with itself). Also keep in mind, that if three particles from three different channels are colocalized, there would be three rows in the Results table.
+11. _ColocIndChX_ = corresponds to the unique detection index (last column) in Results table, corresponding to the particle in another channel (if colocalized). Zero otherwise.
+12. _Index_ = unique index for each detection.
