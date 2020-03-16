@@ -7,7 +7,7 @@ For **colocalization** you need a [color composite image](https://imagej.net/Col
 Plugin works with time/z-stacks.  
 
 Launch the detection by choosing _Plugins->ComDet->Detect Particles_.
-![open plugin](http://katpyxa.info/software/ComDet/ComDet_open.png)
+![open plugin](http://katpyxa.info/software/ComDet/ComDet_open_v.0.5.0.png)
 
 ## Simple detection
 
