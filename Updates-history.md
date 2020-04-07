@@ -1,3 +1,7 @@
+## 0.5.1
+- fixed "frames/slices" jumping during preview, now detection is previewed only on the frame/slice that is selected before the start of plugin;
+- in threshold calculation/gaussian histogram fitting removal of the peak substituted to its smoothing. 
+
 ## 0.5.0
 Major update.
 
