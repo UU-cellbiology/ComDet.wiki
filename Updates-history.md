@@ -1,3 +1,8 @@
+## 0.5.2
+- in case of "no particles detected", plugin now generates an empty Results table and does not show anymore the window with a message. It should be better for batch/macro running mode (suggested by Christian Bates);
+- fixed small bug with preview of detections;
+- added an option of "Add non-colocalized particles" to ROI manager (suggested by Sonny Panichnantakul). 
+
 ## 0.5.1
 - fixed "frames/slices" jumping during preview, now detection is previewed only on the frame/slice that is selected before the start of plugin;
 - in threshold calculation/gaussian histogram fitting removal of the peak substituted to its smoothing. 
