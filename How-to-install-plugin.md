@@ -8,7 +8,7 @@ To install plugin in FIJI:
 
 To install plugin manually in ImageJ:
 
-* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/raw/master/target/ComDet_-0.5.2.jar) **and** [JAMA library](https://math.nist.gov/javanumerics/jama/Jama-1.0.3.jar) files into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for _C:\Program Files\ImageJ\plugins_)
+* download and copy the [latest version of ComDet](https://github.com/ekatrukha/ComDet/blob/master/target/ComDet_-0.5.3.jar?raw=true) **and** [JAMA library](https://math.nist.gov/javanumerics/jama/Jama-1.0.3.jar) files into the **plugins** folder of your ImageJ of Fiji. (for example, in Windows look for _C:\Program Files\ImageJ\plugins_)
 * restart ImageJ/Fiji
 * plugin will appear in _Plugins_ menu
 
