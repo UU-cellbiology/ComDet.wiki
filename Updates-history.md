@@ -1,3 +1,6 @@
+## 0.5.3
+- added an option to "Reset" or "Append" new results in the "Summary" table.
+
 ## 0.5.2
 - in case of "no particles detected", plugin now generates an empty Results table and does not show anymore the window with a message. It should be better for batch/macro running mode (suggested by Christian Bates);
 - fixed small bug with preview of detections;
