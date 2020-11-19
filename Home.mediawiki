@@ -5,6 +5,7 @@ Welcome to the '''ComDet''' plugin wiki!
 * '''[[How to install plugin]]'''
 * '''[[How to use plugin (Text Tutorial)]]'''
 * '''[[How does detection work?]]'''
+* '''[[How to cite plugin?]]'''
 
 The plugin is under constant development, see [[Updates history]] for changes.
 
