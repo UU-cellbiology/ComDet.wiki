@@ -1,3 +1,6 @@
+## 0.5.4
+- added extra columns to "Summary" Table corresponding to the case where all channels colocalize (with channel 1 as a reference, see updated description for details);
+
 ## 0.5.3
 - added an option to "Reset" or "Append" new results in the "Summary" table.
 
