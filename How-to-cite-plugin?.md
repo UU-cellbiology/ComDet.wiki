@@ -2,7 +2,7 @@ We do not have a separate paper for this plugin, it is constantly under developm
 
 Therefore there are two ways to do it, depending on a journal policy:
 
-1) You can cite it by providing direct link to the code, pointing out the version, like this:
+1) You can cite it by providing a direct link to the code, pointing out the version, like this:
 
 > "_detection, colocalization, and quantification were performed using ComDet v.0.5.3 plugin for ImageJ (https://github.com/ekatrukha/ComDet)._"
 
