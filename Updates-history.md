@@ -1,3 +1,6 @@
+## 0.5.5
+- previously in the case of zero detected particles, "append" Summary table function would reset the table, now it appends zero detections, thanks to Giel Korsten feedback.
+
 ## 0.5.4
 - added extra columns to "Summary" Table corresponding to the case where all channels colocalize (with channel 1 as a reference, see updated description for details);
 
