@@ -72,10 +72,12 @@ Also "_Add to ROI Manager_" option is available. ROIs will have names in the for
 _Only ROI detection_ mode (as described above) also automatically works in this case. 
 
 ## Results table
-Here is example of '_Results_' table ('_Summary_' table is kind of self-explanatory). 
+Here is an example of '_Results_' table ('_Summary_' table is kind of self-explanatory). 
 
 ![Results table](http://katpyxa.info/software/ComDet/Results_v.0.5.0.png)  
 
+The number of entries in this table is always equal to the number of detected
+particles in all channels, it is independent of colocalization analysis parameters.  
 
 Columns are: 
 1. _Abs_frame_ = absolute frame number in stack/hyperstack (unique frame number)
@@ -87,6 +89,9 @@ Columns are:
 7. _xMin_, _yMin_, _xMax_, _yMax_ = coordinate of rectangle around spot (in pixels)
 8. _NArea_ = [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) of the spot in pixels
 9. _IntegrIntChX_ = for each channel (marked by X number) shows the spot's integrated intensity: the sum of all pixels intensity inside [the thresholded area](https://github.com/ekatrukha/ComDet/wiki/How-does-detection-work%3F) minus average spot-specific backgrounds. Background value is calculated as the average intensity of pixels along the perimeter of the rectangle.
-10. _ColocChX_ = equals to 1, if the spot is colocalized in this channel (marked by X number) and 0 otherwise. Notice, that it is always 1 in the channel, where the particle itself is detected (so it kind of colocalizes with itself). Also keep in mind, that if three particles from three different channels are colocalized, there would be three rows in the Results table.
+Notice that in case of colocalization, this value is calculated using the area/size of the spot obtained in detected channel.
+
+10. _ColocChX_ = equals to 1, if the spot is colocalized in this channel (marked by X number) and 0 otherwise. Notice, that it is always 1 in the channel, where the particle itself is detected (so it kind of colocalizes with itself). Also keep in mind, that if three particles from three different channels are colocalized, there would be three rows in the Results table. But! For three (and more) colors combinations there could be a situation when this value is less. For example, if particle in ch1 colocalized with ch2, ch2 colocalized with ch3, but ch1 and ch3 distance is larger the colocalization distance, so they are not colocalized. The main purpose of these columns is to provide you with information on this situation so you can perform a detailed analysis and extract the required info yourself (by filtering data in Excel or any other program).
+
 11. _ColocIndChX_ = corresponds to the unique detection index (last column) in Results table, corresponding to the particle in another channel (if colocalized). Zero otherwise.
 12. _Index_ = unique index for each detection.
