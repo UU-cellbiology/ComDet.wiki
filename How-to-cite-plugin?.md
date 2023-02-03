@@ -4,7 +4,7 @@ Therefore there are two ways to do it, depending on a journal policy:
 
 1) You can cite it by providing a direct link to the code, pointing out the version, like this:
 
-> "_detection, colocalization, and quantification were performed using ComDet v.0.5.3 plugin for ImageJ (https://github.com/ekatrukha/ComDet)._"
+> "_detection, colocalization, and quantification were performed using ComDet v.0.5.5 plugin for ImageJ (https://github.com/UU-cellbiology/ComDet)._"
 
 and specify the parameters range used.
 
