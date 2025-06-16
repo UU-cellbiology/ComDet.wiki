@@ -1,5 +1,9 @@
+## 0.5.6
+- added an option to choose between integrated intensity estimation for colocalized spots in other channels according to [this thread](https://forum.image.sc/t/comdet-0-5-4-merges-rectangle-of-colocalized-spots-changing-integint-of-particles/113502/5);
+- updated to pom 40.0.0;
+
 ## 0.5.5
-- previously in the case of zero detected particles, "append" Summary table function would reset the table, now it appends zero detections, thanks to Giel Korsten feedback.
+- previously in the case of zero detected particles, "append" Summary table function would reset the table, now it appends zero detections, thanks to Giel Korsten feedback;
 
 ## 0.5.4
 - added extra columns to "Summary" Table corresponding to the case where all channels colocalize (with channel 1 as a reference, see updated description for details);
